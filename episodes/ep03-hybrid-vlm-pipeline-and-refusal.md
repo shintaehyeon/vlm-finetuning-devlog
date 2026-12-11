@@ -1,5 +1,7 @@
 # [EP.03] 단순 분류를 넘어 2-Stage 하이브리드 VLM으로 — 기본 모델 80% 답변 거부와 환각
 
+> 🇰🇷 **한국어** | 🇺🇸 **[English Version](./en/ep03-hybrid-vlm-pipeline-and-refusal.md)** | 📚 [전체 목차](../README.md)
+
 > **Period**: 8주차  
 > **TL;DR**  
 > 단일 분류기(`ResNet-18`)의 한계를 넘기 위해 **Stage 1 객체 탐지(`YOLO`) + Stage 2 시각-언어 모델(`Qwen2-VL-2B-Instruct`)** 의 2-Stage 하이브리드 파이프라인을 설계했습니다. 하지만 사전학습된 기본 VLM에 Zero-Shot 프롬프트만 적용해 테스트한 결과 **답변 거부율 80% · 3단계 서식 준수율 0% · 심각한 도메인 환각**이 터지며, 프롬프트 엔지니어링만으로는 특화 도메인 문제를 풀 수 없음을 확인했습니다.

@@ -1,5 +1,7 @@
 # [EP.10] `transformers 4.46.3` 소스 패치 — ViT Gradient Checkpointing으로 VRAM 23.5GB → 10.5GB (-55.2%)
 
+> 🇰🇷 **한국어** | 🇺🇸 **[English Version](./en/ep10-vit-gradient-checkpointing-oom-patch.md)** | 📚 [전체 목차](../README.md)
+
 > **Period**: 15 ~ 16주차 (엔지니어링 트러블슈팅 딥다이브)  
 > **TL;DR**  
 > EP.09에서 설계한 **Full Multimodal QLoRA (326개 Linear 모듈 전량 해동)** 와 **Dual-View (원본 + 확대 크롭 2장)** 를 `Qwen2-VL-7B`에 적용하자, 단일 RTX 3090(24GB)에서 **`23.53GB`로 CUDA OOM**이 발생했습니다.  

@@ -1,5 +1,7 @@
 # [EP.02] 디스크가 없으면 RAM으로 — 인메모리 스트리밍 데이터로더와 ResNet-18 Apple MPS 학습
 
+> 🇰🇷 **한국어** | 🇺🇸 **[English Version](./en/ep02-inmemory-streaming-and-resnet18.md)** | 📚 [전체 목차](../README.md)
+
 > **Period**: 6 ~ 7주차  
 > **TL;DR**  
 > 600GB 원천 이미지를 로컬 디스크에 내려받을 수 없는 환경에서, 원격 스토리지로부터 이미지 바이트를 **RAM 버퍼(`io.BytesIO`)로 직접 스트리밍해 텐서로 디코딩하고 배치 직후 휘발시키는 PyTorch 커스텀 `Dataset`** 을 구현했습니다. 이를 통해 로컬 디스크 저장 0GB로 **ResNet-18 Transfer Learning (Apple Metal MPS)** 을 완주해 10종 작물 분류 검증 정확도 **100.00%** 와 실시간 추론 데모를 확보했습니다.

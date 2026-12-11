@@ -1,5 +1,7 @@
 # [EP.04] 4.2MB 어댑터의 기적 — LoRA 파인튜닝과 Prompt Loss Masking (`labels = -100`)
 
+> 🇰🇷 **한국어** | 🇺🇸 **[English Version](./en/ep04-lora-4mb-and-prompt-loss-masking.md)** | 📚 [전체 목차](../README.md)
+
 > **Period**: 8 ~ 9주차  
 > **TL;DR**  
 > 22억 파라미터(`~4.4GB`) VLM 전체를 재학습(Full Fine-Tuning)하는 대신, 전체 가중치를 동결하고 Self-Attention에 저계수 행렬만 덧붙이는 **PEFT LoRA**(`Rank 8`, 학습 파라미터 **0.049% = 4.2MB**)를 적용했습니다. 여기에 입력 프롬프트 토큰을 손실 계산에서 제외하는 **`Prompt Loss Masking (labels = -100)`** 을 결합하자 단 2 Epochs(약 1분) 만에 **답변 거부율 `80% → 0%`, 3단계 서식 준수율 `0% → 100%`** 를 달성했습니다.

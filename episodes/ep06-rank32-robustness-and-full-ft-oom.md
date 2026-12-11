@@ -1,5 +1,7 @@
 # [EP.06] 피드백 4대 과제 전수 검증 — Rank 32 과적합 반전 · BBox 강건성 · Full FT 24GB OOM 실측
 
+> 🇰🇷 **한국어** | 🇺🇸 **[English Version](./en/ep06-rank32-robustness-and-full-ft-oom.md)** | 📚 [전체 목차](../README.md)
+
 > **Period**: 11주차  
 > **TL;DR**  
 > 10주차 발표 직후 받은 4가지 핵심 질문(**① Rank 32까지 늘리면 더 좋나? ② YOLO 박스가 틀어져도 VLM이 버티나? ③ Full Fine-Tuning은 24GB GPU에서 안 되나? ④ 100장 Toy 데이터 탈출**)을 RTX 3090(24GB)에서 직접 실측 검증했습니다. **Rank 32의 "수치 최저 vs 생성 붕괴" 반전**, **Full Fine-Tuning 23.66GB 실제 OOM 로그**, 그리고 **정답 데이터 내부의 좌표 오염 발견**까지 — 정량 지표 뒤에 숨은 실전 함정들을 모두 캐낸 주차였습니다.

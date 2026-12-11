@@ -1,5 +1,7 @@
 # [EP.08] FP16 YOLO · 픽셀 가림 74.8% 감사 · 충격의 `Image OFF` 역전 & 4-bit 붕괴 (2B / 7B)
 
+> 🇰🇷 **한국어** | 🇺🇸 **[English Version](./en/ep08-fp16-yolo-bbox-occlusion-and-vlm-vs-llm.md)** | 📚 [전체 목차](../README.md)
+
 > **Period**: 14주차 전반  
 > **TL;DR**  
 > **"VLM을 끝까지 써야 하는가, 버리고 순수 LLM으로 가야 하는가?"** 를 2B/3B(BF16)와 7B(4-bit NF4 QLoRA) 양 체급에서 통제 실험으로 정면 대결시켰습니다. 그 과정에서 **① FP16 YOLO의 용량 -50% · 정확도 손실 0.00%p**, **② 기존 BBox가 초소형 해충을 최대 74.8% 덮어 가리던 원인 규명**, **③ 이미지를 끈 동일 백본(`Image OFF`)과 순수 LLM이 VLM을 앞서고 오탐 교정률은 `0.0%`였던 Modality Collapse 충격**을 실측했습니다.

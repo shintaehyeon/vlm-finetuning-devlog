@@ -1,5 +1,7 @@
 # [EP.05] "VLM이 진짜 사진을 본 게 맞아?" — 8:1:1 누수 0건 · 2×2 Ablation · LoRA Rank 4/8/16 완주
 
+> 🇰🇷 **한국어** | 🇺🇸 **[English Version](./en/ep05-zero-leakage-ablation-and-rank-sweep.md)** | 📚 [전체 목차](../README.md)
+
 > **Period**: 9 ~ 10주차  
 > **TL;DR**  
 > 주간 리뷰에서 받은 3가지 핵심 질문(**① 왜 8:1:1 분할이 아닌가? ② VLM이 진짜 사진을 보는가, 좌표 숫자는 왜 넣었나? ③ 왜 Rank 8인가?**)에 답하기 위해, **Group ID 격리(데이터 누수 0건) `8:1:1` 재분할 + 좌표 노이즈 제거(Prompt Diet) + `2×2 Ablation` + `LoRA Rank 4 vs 8 vs 16` 정량 비교**를 완주했습니다.
